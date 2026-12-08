@@ -16,7 +16,7 @@ Right now I'm strengthening my DSA, building Spring Boot projects end to end, an
 - ☕ Building backend systems with Java & Spring Boot
 - 🤖 Exploring Machine Learning through hands-on projects
 - 🧩 Practicing Data Structures & Algorithms for placements
-- 🎯 Aiming for SDE Intern opportunities at product-based companies
+- 🎯 Aiming for SDE opportunities 
 
 ---
 
