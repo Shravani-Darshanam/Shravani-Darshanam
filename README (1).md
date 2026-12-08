@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shravani
 
-**Java Developer • Spring Boot • Backend • ML Enthusiast • Problem Solver**
+**Java Developer • Spring Boot • Backend • Problem Solver**
 
 I'm a final-year B.Tech student in Electronics and Communication Engineering at RGUKT Basar, passionate about building practical backend applications, and preparing for SDE Intern roles at product-based companies.
 
