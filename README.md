@@ -1,92 +1,117 @@
-# 👋 Hi, I'm Shravani
+# Hi, I'm Shravani 👋
 
-**Java Developer • Spring Boot • Backend • Problem Solver**
+### Aspiring Backend Developer | Java | Spring Boot | SQL
 
-I'm a final-year B.Tech student in Electronics and Communication Engineering at RGUKT Basar, passionate about building practical backend applications, and preparing for SDE Intern roles at product-based companies.
+I'm a final-year **B.Tech student in Electronics and Communication Engineering at RGUKT Basar**, interested in backend engineering and building practical software applications.
 
-Right now I'm strengthening my DSA, building Spring Boot projects end to end, and turning what I learn into real, working applications.
+Currently, I'm strengthening my problem-solving skills, developing backend projects with Java and Spring Boot, and exploring the fundamentals of software engineering.
 
-> "Build. Break. Learn. Improve. Repeat."
-
----
-
-## 🚀 About Me
-
-- 🎓 Final-year ECE student at RGUKT Basar, Telangana
-- ☕ Building backend systems with Java & Spring Boot
-- 🤖 Exploring Machine Learning through hands-on projects
-- 🧩 Practicing Data Structures & Algorithms for placements
-- 🎯 Aiming for SDE opportunities 
+> Build. Break. Learn. Improve. Repeat.
 
 ---
 
-## 🧰 Tech Stack
+## About Me
 
-**💻 Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**🌐 Development**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**🛠️ Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+- 🎓 Final-year B.Tech ECE student at RGUKT Basar, Telangana, India.
+- ☕ Focused on Java, Spring Boot, REST APIs, and backend development.
+- 🧩 Practicing Data Structures and Algorithms for technical interviews.
+- 🗄️ Learning database design, SQL, and core computer science concepts.
+- 🌱 Exploring Machine Learning through hands-on projects.
+- 🎯 Working towards Software Development Engineer opportunities.
 
 ---
 
-## 🌟 Featured Projects
+## Technical Skills
 
-### 🎟️ Ticket Booking System
-An event/movie ticket booking backend with seat booking.
+**Languages**
 
-**Tech:** Java • Spring Boot • SQL
-🔗 [View Project](https://github.com/Shravani-Darshanam/ticket-booking-system)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-### 📌 JobTrack — Job Application Tracker
-A full-stack tracker to organize job applications.
+**Backend & Databases**
 
-**Tech:** JavaScript • Spring Boot 3 • MySQL
-🔗 [View Project](https://github.com/Shravani-Darshanam/jobtrack)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 
-### 🤖 ML Intent Chatbot
-A customer-support chatbot that classifies queries into intents, served through a FastAPI backend and deployed on Render.
+**Tools & Platforms**
 
-**Tech:** Python • FastAPI • TF-IDF • Logistic Regression • JavaScript
-🔗 [View Project](https://github.com/Shravani-Darshanam/my-ml-chatbot)
-
-### 💬 Sentiment Analysis for Product Reviews
-A machine learning project that analyzes product reviews to classify their sentiment.
-
-**Tech:** Python • Machine Learning • Jupyter Notebook
-🔗 [View Project](https://github.com/Shravani-Darshanam/SENTIMENT-ANALYSIS-FOR-PRODUCT-REVIEWS)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 
 ---
 
-## 📚 Currently Learning
+## Featured Projects
 
-**Core CS:** Data Structures & Algorithms • SQL • Operating Systems • Computer Networks • System Design
-**Backend:** Spring Boot • REST APIs • JWT Security • Database Design
-**AI / ML:** Machine Learning
+### 1. Ticket Booking System
+A backend application for managing events and ticket bookings, with a focus on application logic and database operations.
+
+**Technologies:** Java · Spring Boot · SQL
+
+[View Repository](https://github.com/Shravani-Darshanam/ticket-booking-system)
+
+### 2. JobTrack – Job Application Tracker
+A full-stack application designed to organize and track job applications.
+
+**Technologies:** JavaScript · Spring Boot · MySQL
+
+[View Repository](https://github.com/Shravani-Darshanam/jobtrack)
+
+### 3. ML Intent Chatbot
+A customer-support chatbot that classifies user queries into predefined intents using machine learning and provides responses through a FastAPI backend.
+
+**Technologies:** Python · FastAPI · TF-IDF · Logistic Regression · JavaScript
+
+[View Repository](https://github.com/Shravani-Darshanam/my-ml-chatbot)
+
+### 4. Product Review Sentiment Analysis
+A machine learning project that analyzes product reviews and classifies their sentiment.
+
+**Technologies:** Python · Scikit-learn · TF-IDF · Jupyter Notebook
+
+[View Repository](https://github.com/Shravani-Darshanam/SENTIMENT-ANALYSIS-FOR-PRODUCT-REVIEWS)
 
 ---
 
-## 🎯 2026–27 Goals
+## Open Source Contributions
 
-- 🚀 Land an SDE Intern role at a product-based company
-- 🧩 Get strong at DSA and problem solving
-- ☕ Ship polished, well-documented Spring Boot projects
-- 📈 Keep improving my GitHub and technical profile
+### OWASP VulnerableApp – Telugu Documentation
+
+Contributed Telugu language support to [SasanLabs/VulnerableApp](https://github.com/SasanLabs/VulnerableApp).
+
+- Added Telugu translations for project documentation.
+- Updated language navigation and locale references.
+- Incorporated maintainer feedback through multiple review iterations.
+
+<ins>My first merged open-source contribution.</ins>
+
+🔗 [View Pull Request #1053](https://github.com/SasanLabs/VulnerableApp/pull/1053)
 
 ---
 
-## 🌐 Connect With Me
+## Currently Learning
+
+- **Data Structures & Algorithms:** Problem-solving patterns and interview preparation.
+- **Backend Development:** Spring Boot, REST APIs, authentication, and database design.
+- **Computer Science Fundamentals:** DBMS, Operating Systems, and Computer Networks.
+- **AI / ML:** Machine Learning fundamentals and practical applications.
+
+---
+
+## Goals
+
+- Build reliable and well-structured backend applications.
+- Strengthen DSA and problem-solving skills.
+- Contribute to more open-source projects.
+- Secure an opportunity in software development.
+- Continuously learn, build, and improve.
+
+---
+
+## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravani-darshanam-071875260/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam)
@@ -96,10 +121,4 @@ A machine learning project that analyzes product reviews to classify their senti
 
 ---
 
-## 💭 A Little More About Me
-
-I enjoy learning by building. Instead of only studying concepts, I turn them into projects and real applications, and every repository here is a step in that journey.
-
-⭐ If you find something interesting, feel free to explore the repositories!
-
-*Thanks for visiting my profile! 🚀*
+*Thanks for stopping by. I'm always learning, building, and looking for opportunities to contribute.* 🚀
