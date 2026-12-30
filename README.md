@@ -1,14 +1,14 @@
-<div align="center" style="background-color:#0D1117; border:1px solid #30363D; border-radius:14px; padding:36px 24px;">
+<div align="center" style="background-color:#0D1117; border:1px solid #30363D; border-top:4px solid #58A6FF; border-radius:14px; padding:36px 28px;">
 
 # <span style="color:#F0F6FC">Shravani Darshanam</span>
 
-![Animated role typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3200&pause=1000&center=true&vCenter=true&width=720&height=46&background=0D1117&color=58A6FF&lines=Backend+Engineer+%7C+Java+%26+Spring+Boot;AI+%26+RAG+Enthusiast;Building+Practical+Software;Open+to+SDE+Opportunities)
+<p style="color:#58A6FF; font-size:16px"><strong>Aspiring Software Developer &nbsp;·&nbsp; Java &amp; Spring Boot &nbsp;·&nbsp; Backend Engineering &nbsp;·&nbsp; AI</strong></p>
 
 <p style="color:#8B949E">Final-year B.Tech in Electronics and Communication Engineering @ RGUKT Basar, Telangana, India</p>
 
-> <span style="color:#C9D1D9">*Build. Break. Learn. Improve. Repeat.*</span>
+> <span style="color:#C9D1D9">Build. Break. Learn. Improve. Repeat.</span>
 
-![Status](https://img.shields.io/badge/status-open_to_SDE_roles-238636?style=flat-square&logo=githubactions&logoColor=white)
+<br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravani-darshanam-071875260/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam)
@@ -18,18 +18,34 @@
 
 </div>
 
-<div align="center" style="padding-top:22px;">
+<br>
 
-<img alt="GitHub stats for Shravani Darshanam" src="https://github-readme-stats.vercel.app/api?username=Shravani-Darshanam&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" />
-<img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shravani-Darshanam&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+<table align="center" width="100%" style="border-collapse:separate; border-spacing:10px;">
+<tr>
+<td align="center" width="25%" style="background-color:#0D1117; border:1px solid #30363D; border-radius:10px; padding:16px 8px;">
+<span style="color:#58A6FF; font-size:24px"><strong>5</strong></span><br>
+<span style="color:#8B949E; font-size:12px">PROJECTS BUILT</span>
+</td>
+<td align="center" width="25%" style="background-color:#0D1117; border:1px solid #30363D; border-radius:10px; padding:16px 8px;">
+<span style="color:#3FB950; font-size:24px"><strong>1</strong></span><br>
+<span style="color:#8B949E; font-size:12px">MERGED OSS PR</span>
+</td>
+<td align="center" width="25%" style="background-color:#0D1117; border:1px solid #30363D; border-radius:10px; padding:16px 8px;">
+<span style="color:#F0F6FC; font-size:24px"><strong>Java</strong></span><br>
+<span style="color:#8B949E; font-size:12px">SPRING BOOT · REST</span>
+</td>
+<td align="center" width="25%" style="background-color:#0D1117; border:1px solid #30363D; border-radius:10px; padding:16px 8px;">
+<span style="color:#BC8CFF; font-size:24px"><strong>AI</strong></span><br>
+<span style="color:#8B949E; font-size:12px">RAG · LLMS</span>
+</td>
+</tr>
+</table>
 
-</div>
-
----
+<br>
 
 <div style="background-color:#0D1117; border:1px solid #30363D; border-radius:12px; padding:22px 26px;">
 
-## <span style="color:#F0F6FC">About</span>
+## <span style="color:#58A6FF">01 / </span><span style="color:#F0F6FC">About</span>
 
 <span style="color:#C9D1D9">I'm a final-year **B.Tech ECE student at RGUKT Basar**, focused on building reliable backend systems and practical AI-powered applications. I enjoy taking projects end to end — from API design and database modeling to integrating LLM workflows — and understanding how software behaves behind the scenes.</span>
 
@@ -44,7 +60,7 @@
 
 <div style="background-color:#0D1117; border:1px solid #30363D; border-radius:12px; padding:22px 26px; margin-top:18px;">
 
-## <span style="color:#F0F6FC">Technical Skills</span>
+## <span style="color:#58A6FF">02 / </span><span style="color:#F0F6FC">Technical Skills</span>
 
 | Category | Stack |
 | :--- | :--- |
@@ -58,21 +74,36 @@
 
 <div style="background-color:#0D1117; border:1px solid #30363D; border-radius:12px; padding:22px 26px; margin-top:18px;">
 
-## <span style="color:#F0F6FC">Featured Projects</span>
+## <span style="color:#58A6FF">03 / </span><span style="color:#F0F6FC">Featured Projects</span>
 
-| Project | Description | Technologies | Links |
+### <span style="color:#F0F6FC">CareerIQ — AI Career Intelligence Agent</span>
+
+![Featured](https://img.shields.io/badge/FEATURED-58A6FF?style=flat-square)
+
+An AI-powered career intelligence platform that evaluates career readiness through resume analysis, job description evaluation, and skill gap identification.
+
+- RAG-based resume question answering using **ChromaDB** and **Google Gemini**
+- Conversational AI workflows with **LangGraph**
+- JWT authentication, Google Sign-In, and conversation history
+
+**Stack:** Python · FastAPI · React · Google Gemini · LangChain · LangGraph · ChromaDB · SQLite
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-3FB950?style=flat-square&logo=vercel&logoColor=white)](https://ai-career-intelligence-agent-three.vercel.app) [![GitHub](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam/AI-Career-Intelligence-Agent) [![API Docs](https://img.shields.io/badge/API_Docs-009688?style=flat-square&logo=fastapi&logoColor=white)](https://careeriq-backend-7ca0.onrender.com/docs)
+
+<br>
+
+| Project | Description | Technologies | Link |
 | :--- | :--- | :--- | :--- |
-| **CareerIQ** — AI Career Intelligence Agent | AI-powered career readiness platform with resume and job-description analysis, skill-gap identification, RAG-based resume Q&A (ChromaDB + Gemini), LangGraph conversational workflows, JWT auth, Google Sign-In, and conversation history. | Python · FastAPI · React · Google Gemini · LangChain · LangGraph · ChromaDB · SQLite | [Live Demo](https://ai-career-intelligence-agent-three.vercel.app) · [Code](https://github.com/Shravani-Darshanam/AI-Career-Intelligence-Agent) · [API Docs](https://careeriq-backend-7ca0.onrender.com/docs) |
-| **Ticket Booking System** | Backend application for managing events and ticket bookings, focused on REST API design, business logic, and database operations. | Java · Spring Boot · Spring Data JPA · MySQL | [Repository](https://github.com/Shravani-Darshanam/ticket-booking-system) |
-| **JobTrack** — Job Application Tracker | Full-stack application to organize and track job applications in one place. | JavaScript · Spring Boot · MySQL | [Repository](https://github.com/Shravani-Darshanam/jobtrack) |
-| **ML Intent Chatbot** | Customer-support chatbot that classifies user queries into predefined intents with ML and generates responses via a FastAPI backend. | Python · FastAPI · TF-IDF · Logistic Regression · JavaScript | [Repository](https://github.com/Shravani-Darshanam/my-ml-chatbot) |
-| **Product Review Sentiment Analysis** | Text-processing and classification pipeline that categorizes product reviews by sentiment. | Python · Scikit-learn · TF-IDF · Logistic Regression · Linear SVC · Jupyter | [Repository](https://github.com/Shravani-Darshanam/SENTIMENT-ANALYSIS-FOR-PRODUCT-REVIEWS) |
+| **Ticket Booking System** | Backend for managing events and ticket bookings, focused on REST API design, business logic, and database operations. | Java · Spring Boot · Spring Data JPA · MySQL | [Repository](https://github.com/Shravani-Darshanam/ticket-booking-system) |
+| **JobTrack** | Full-stack application to organize and track job applications. | JavaScript · Spring Boot · MySQL | [Repository](https://github.com/Shravani-Darshanam/jobtrack) |
+| **ML Intent Chatbot** | Customer-support chatbot classifying queries into predefined intents with ML and responding via FastAPI. | Python · FastAPI · TF-IDF · Logistic Regression · JavaScript | [Repository](https://github.com/Shravani-Darshanam/my-ml-chatbot) |
+| **Product Review Sentiment Analysis** | Text-processing and classification pipeline for product review sentiment. | Python · Scikit-learn · TF-IDF · Logistic Regression · Linear SVC · Jupyter | [Repository](https://github.com/Shravani-Darshanam/SENTIMENT-ANALYSIS-FOR-PRODUCT-REVIEWS) |
 
 </div>
 
 <div style="background-color:#0D1117; border:1px solid #238636; border-radius:12px; padding:22px 26px; margin-top:18px;">
 
-## <span style="color:#3FB950">Open Source Contributions</span>
+## <span style="color:#3FB950">04 / </span><span style="color:#F0F6FC">Open Source Contributions</span>
 
 **[OWASP VulnerableApp — Telugu Documentation](https://github.com/SasanLabs/VulnerableApp)**
 
@@ -83,28 +114,35 @@
 
 </div>
 
-<div style="background-color:#0D1117; border:1px solid #30363D; border-radius:12px; padding:22px 26px; margin-top:18px;">
+<table align="center" width="100%" style="border-collapse:separate; border-spacing:18px 0; margin-top:18px;">
+<tr>
+<td width="50%" valign="top" style="background-color:#0D1117; border:1px solid #30363D; border-radius:12px; padding:22px 24px;">
 
-## <span style="color:#F0F6FC">Currently Learning &amp; Goals</span>
+## <span style="color:#58A6FF">05 / </span><span style="color:#F0F6FC">Currently Learning</span>
 
-**Currently Learning**
 - **Data Structures & Algorithms** — problem-solving patterns and interview preparation
-- **Backend Development** — Java, Spring Boot, REST APIs, authentication, and database design
-- **Computer Science Fundamentals** — DBMS, Operating Systems, and Computer Networks
-- **AI & Generative AI** — RAG pipelines, LLM applications, and AI integration
+- **Backend Development** — Java, Spring Boot, REST APIs, authentication, database design
+- **Computer Science Fundamentals** — DBMS, Operating Systems, Computer Networks
+- **AI & Generative AI** — RAG pipelines, LLM applications, AI integration
 
-**Goals**
-- Build reliable, maintainable, and well-structured backend applications
+</td>
+<td width="50%" valign="top" style="background-color:#0D1117; border:1px solid #30363D; border-radius:12px; padding:22px 24px;">
+
+## <span style="color:#58A6FF">06 / </span><span style="color:#F0F6FC">Goals</span>
+
+- Build reliable, maintainable, well-structured backend applications
 - Strengthen DSA and problem-solving skills
 - Contribute to meaningful open-source projects
 - Explore practical applications of AI and software engineering
 - Grow as a Software Development Engineer
 
-</div>
+</td>
+</tr>
+</table>
 
 <div align="center" style="background-color:#0D1117; border:1px solid #30363D; border-radius:12px; padding:26px 24px; margin-top:18px;">
 
-## <span style="color:#F0F6FC">Let's Connect</span>
+## <span style="color:#58A6FF">07 / </span><span style="color:#F0F6FC">Let's Connect</span>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravani-darshanam-071875260/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam)
