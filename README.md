@@ -1,14 +1,6 @@
-<div align="center" style="background-color:#0D1117; border:1px solid #30363D; border-radius:16px; padding:40px 28px;">
+<div align="center">
 
-# <span style="color:#F0F6FC">Shravani Darshanam</span>
-
-<p style="color:#58A6FF; font-size:16px"><strong>Aspiring Software Developer &nbsp;·&nbsp; Java &amp; Spring Boot &nbsp;·&nbsp; Backend &nbsp;·&nbsp; AI</strong></p>
-
-<p style="color:#8B949E">Final-year B.Tech in Electronics and Communication Engineering @ RGUKT Basar, Telangana, India</p>
-
-> <span style="color:#C9D1D9">Build. Break. Learn. Improve. Repeat.</span>
-
-<br>
+<img width="100%" alt="Shravani Darshanam — Aspiring Software Developer, Java & Spring Boot, Backend & AI" src="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/main/assets/banner.svg" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravani-darshanam-071875260/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam)
@@ -16,12 +8,11 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shrvniverse)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravanidarshanam9@gmail.com)
 
-<br><br>
-
-<p style="color:#8B949E; font-size:12px">CONTRIBUTION ACTIVITY</p>
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/output/github-contribution-grid-snake-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/output/github-contribution-grid-snake.svg" />
   <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/output/github-contribution-grid-snake.svg" />
 </picture>
 
@@ -32,9 +23,9 @@
 
 </div>
 
-<div style="background-color:#0D1117; border:1px solid #30363D; border-radius:16px; padding:32px 36px; margin-top:18px;">
+---
 
-## <span style="color:#58A6FF">About</span>
+## About
 
 I'm a final-year **B.Tech ECE student at RGUKT Basar**, focused on building reliable backend systems and practical AI-powered applications. I enjoy taking projects end to end — from API design and database modeling to integrating LLM workflows — and understanding how software behaves behind the scenes.
 
@@ -47,7 +38,7 @@ I'm a final-year **B.Tech ECE student at RGUKT Basar**, focused on building reli
 
 ---
 
-## <span style="color:#58A6FF">Technical Skills</span>
+## Technical Skills
 
 **Languages**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -66,9 +57,9 @@ I'm a final-year **B.Tech ECE student at RGUKT Basar**, focused on building reli
 
 ---
 
-## <span style="color:#58A6FF">Featured Projects</span>
+## Featured Projects
 
-### <span style="color:#F0F6FC">CareerIQ — AI Career Intelligence Agent</span>
+### CareerIQ — AI Career Intelligence Agent
 
 An AI-powered career intelligence platform that evaluates career readiness through resume analysis, job description evaluation, and skill gap identification.
 
@@ -80,25 +71,25 @@ An AI-powered career intelligence platform that evaluates career readiness throu
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-3FB950?style=flat-square&logo=vercel&logoColor=white)](https://ai-career-intelligence-agent-three.vercel.app) [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam/AI-Career-Intelligence-Agent) [![API Docs](https://img.shields.io/badge/API_Docs-009688?style=flat-square&logo=fastapi&logoColor=white)](https://careeriq-backend-7ca0.onrender.com/docs)
 
-### <span style="color:#F0F6FC">Ticket Booking System</span>
+### Ticket Booking System
 
 Backend application for managing events and ticket bookings, focused on REST API development, application logic, and database operations.
 
 **Stack:** Java · Spring Boot · Spring Data JPA · MySQL · [Repository](https://github.com/Shravani-Darshanam/ticket-booking-system)
 
-### <span style="color:#F0F6FC">JobTrack — Job Application Tracker</span>
+### JobTrack — Job Application Tracker
 
 Full-stack application to organize and track job applications in one place.
 
 **Stack:** JavaScript · Spring Boot · MySQL · [Repository](https://github.com/Shravani-Darshanam/jobtrack)
 
-### <span style="color:#F0F6FC">ML Intent Chatbot</span>
+### ML Intent Chatbot
 
 Customer-support chatbot that classifies queries into predefined intents using machine learning and generates responses through a FastAPI backend.
 
 **Stack:** Python · FastAPI · TF-IDF · Logistic Regression · JavaScript · [Repository](https://github.com/Shravani-Darshanam/my-ml-chatbot)
 
-### <span style="color:#F0F6FC">Product Review Sentiment Analysis</span>
+### Product Review Sentiment Analysis
 
 Machine learning pipeline that analyzes product reviews and classifies sentiment using text processing and classification techniques.
 
@@ -106,24 +97,24 @@ Machine learning pipeline that analyzes product reviews and classifies sentiment
 
 ---
 
-## <span style="color:#3FB950">Open Source Contributions</span>
+## Open Source Contributions
 
 **[OWASP VulnerableApp — Telugu Documentation](https://github.com/SasanLabs/VulnerableApp)**
 
 Contributed Telugu-language documentation: added translations, updated language navigation and locale references, and incorporated maintainer feedback through multiple review iterations.
 
-> <span style="color:#C9D1D9">**First merged open-source contribution** — [View PR #1053](https://github.com/SasanLabs/VulnerableApp/pull/1053)</span>
+> **First merged open-source contribution** — [View PR #1053](https://github.com/SasanLabs/VulnerableApp/pull/1053)
 
 ---
 
-## <span style="color:#58A6FF">Currently Learning</span>
+## Currently Learning
 
 - **Data Structures & Algorithms** — problem-solving patterns and interview preparation
 - **Backend Development** — Java, Spring Boot, REST APIs, authentication, database design
 - **Computer Science Fundamentals** — DBMS, Operating Systems, Computer Networks
 - **AI & Generative AI** — RAG pipelines, LLM applications, AI integration
 
-## <span style="color:#58A6FF">Goals</span>
+## Goals
 
 - Build reliable, maintainable, and well-structured backend applications
 - Strengthen DSA and problem-solving skills
@@ -135,7 +126,7 @@ Contributed Telugu-language documentation: added translations, updated language 
 
 <div align="center">
 
-### <span style="color:#F0F6FC">Let's Connect</span>
+### Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravani-darshanam-071875260/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam)
@@ -143,8 +134,6 @@ Contributed Telugu-language documentation: added translations, updated language 
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shrvniverse)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravanidarshanam9@gmail.com)
 
-<p style="color:#8B949E">Thanks for visiting — always learning, building, and looking for opportunities to contribute.</p>
-
-</div>
+*Thanks for visiting — always learning, building, and looking for opportunities to contribute.*
 
 </div>
