@@ -1,19 +1,22 @@
 <div align="center">
 
-# Shravani Darshanam
-
-### Aspiring Software Developer | Backend Engineering | AI
-
-**Final-year B.Tech ECE @ RGUKT Basar, Telangana, India**
-
-> Build. Break. Learn. Improve. Repeat.
+<img width="100%" alt="Shravani Darshanam — Aspiring Software Developer, Java & Spring Boot, Backend & AI" src="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/main/assets/banner.svg" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravani-darshanam-071875260/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Shravani-Darshanam/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shrvniverse)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravanidarshanam9@gmail.com)
 
 </div>
+
+## Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Shravani-Darshanam/Shravani-Darshanam/output/github-contribution-grid-snake.svg" />
+</picture>
 
 ---
 
@@ -71,6 +74,7 @@ Contributed Telugu-language documentation, updated language navigation and local
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravani-darshanam-071875260/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravani-Darshanam)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Shravani-Darshanam/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shrvniverse)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravanidarshanam9@gmail.com)
 
